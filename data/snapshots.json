@@ -1,0 +1,454 @@
+{
+  "timestamp": "2026-12-04T11:04:41.865633+00:00",
+  "markets": [
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20263R2EYXIANMYYIP5F-TNBA5UZ25",
+      "title": "yes Aaron Wiggins: 1+,no Dyson Daniels: 3+,no Jalen Johnson: 4+,no Kingston Flemings: 4+,no Luguentz Dort: 5+,yes Nickeil Alexander-Walker: 2+,no Onyeka Okongwu: 4+,no Anfernee Simons: 5+,no Joel Embiid: 3+,yes LeBron James: 1+,yes Tyrese Maxey: 1+,yes VJ Edgecombe: 1+,yes Aaron Wiggins: 10+,no Dyson Daniels: 30+,yes Jalen Johnson: 35+,no Kingston Flemings: 20+,no Luguentz Dort: 20+,yes Nickeil Alexander-Walker: 20+,no Onyeka Okongwu: 30+,no Dominick Barlow: 25+,no Joel Embiid: 45+,no LeBron James: 40+,no Tyrese Maxey: 40+,yes VJ Edgecombe: 20+,no Cooper Flagg: 45+,yes P.J. Washington: 15+,yes De'Aaron Fox: 15+,yes Dylan Harper: 20+,no Devin Vassell: 25+,yes Julian Champagnie: 10+,yes Stephon Castle: 25+,yes Victor Wembanyama: 40+,yes Victor Wembanyama: 10+,yes Victor Wembanyama: 4+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026H4TFT64CSIMLSI5Z-OICFYXT5O",
+      "title": "yes Atlanta,yes San Antonio,yes Detroit,yes Memphis,yes Nickeil Alexander-Walker: 15+,yes Tyrese Maxey: 25+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026554IRJZVG5F25O7H-THEDBUCLE",
+      "title": "no Target Price: $499.20,no Target Price: $51,168.32,no Target Price: $5.57850,no Target Price: $0.0552310,no Target Price: $1,566.73,no Target Price: $3,646.05,no Target Price: $62.5206,no Target Price: $3.65978,no Target Price: $3.2718,no Target Price: $43.470,no Target Price: $67.0120,no Target Price: $82.66,no Target Price: $0.8132,no Target Price: $917.3583",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20262GSXEBYMQNBAVLDQ-J7HWNSC6U",
+      "title": "yes San Antonio,no Liberty wins by over 23.5 points,no Boise St. wins by over 33.5 points,no Over 62.5 points,no Over 74.5 points,no Chicago wins by over 1.5 goals",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026QGVPJPHMLSUW3MCV-H77M2KHL3",
+      "title": "no Target Price: $499.20,no Target Price: $51,168.32,no Target Price: $5.57850,no Target Price: $0.0552310,no Target Price: $1,566.73,no Target Price: $62.5206,no Target Price: $3.2718,no Target Price: $67.0120,no Target Price: $82.66,no Target Price: $0.8132,no Target Price: $917.3583",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026MLSCWXQQTUCFNH2A-FLXW3WG2E",
+      "title": "yes Bayern Munich,yes Sporting CP,yes PSG,yes Cooper Flagg: 4+,yes Stephon Castle: 30+,yes Victor Wembanyama: 45+,yes Jalen Johnson: 6+,yes P.J. Washington: 6+,yes Dyson Daniels: 2+,yes Galatasaray",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20267ZNBA6OGDDY3TKWW-T2DFVGUFI",
+      "title": "yes Both Teams To Score,yes Both Teams To Score,yes Galatasaray,yes Leipzig",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026MVJLL4ADOP7FZFFK-BUCL6J67P",
+      "title": "yes Crystal Palace,yes Bournemouth,yes Manchester City,yes Liverpool,yes Leeds United,yes Manchester United,yes Brighton,yes Newcastle,yes Arsenal",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026PXLCXIYOLU4MQXEW-2UCLFHB4F",
+      "title": "yes Galatasaray,yes Tie,yes Bayern Munich,yes Napoli,yes Roma,yes Villarreal,yes Como",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026GK5UCLX4GTXCO72X-RPUJTNSGN",
+      "title": "yes Target Price: $3.65978,yes Target Price: $935.632,no Target Price: $1,326.755",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LRLARVTUCL7NQ5EK-JCABT5ODG",
+      "title": "yes Lorenzo Angelini,yes Ryan Peniston,yes Valerio Aboian,yes Anton Arzhankin,yes Stefan Kozlov,yes Nicolas Jarry,yes Facundo Mena,yes Filip Misolic,yes Gonzalo Villanueva",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026E7WZXLWE7MLSYOWC-KW7J5KXXT",
+      "title": "yes Iva Marinkovic,yes Seo Yun Choi,yes Sandra Samir,yes Aneta Laboutkova,yes Nellie Taraba Wallberg",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026FFPMLUCLN3MJKWSH-MKAGZCBJ3",
+      "title": "yes Aston Villa,no Tie,yes Manchester City,no Tie,yes Leeds United,no Tie,yes Brighton,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 2.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026TP6766UCLA5XQKVG-A2UJ5A7CY",
+      "title": "yes PSG,yes VJ Edgecombe: 4+,yes Stephon Castle: 4+,yes Joel Embiid: 8+,yes Victor Wembanyama: 10+,yes Utah",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026JSWFP6URUN53R356-AEPLBRI7Z",
+      "title": "no Coventry,no Tottenham,yes Boise St.,yes Georgia,no Texas Tech wins by over 4.5 points,no North Texas wins by over 4.5 points,no Wake Forest wins by over 4.5 points,yes Over 39.5 points,yes Minnesota,yes San Francisco,yes Tucker Kraft: 15+,yes Chase Brown: 20+,no Cleveland wins by over 4.5 points,no New Orleans wins by over 4.5 points,no Pittsburgh wins by over 10.5 points,no Chicago wins by over 10.5 points,yes Christian McCaffrey: 1+,yes Minnesota over 20.5 points,yes Over 39.5 points,no Vancouver wins by over 1.5 goals,yes Matt Fitzpatrick",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026TBZL7NBAO3YVCVGU-X5LJ2FPHX",
+      "title": "no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,yes PSG,yes LeBron James: 2+,yes Julian Champagnie: 1+,yes VJ Edgecombe: 4+,yes Victor Wembanyama: 40+,no Kingston Flemings: 15+,no Onyeka Okongwu: 25+,no Dominick Barlow: 20+,no VJ Edgecombe: 25+,yes Dyson Daniels: 2+,yes Al Nassr,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored,no Over 4.5 goals scored",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026R7M6F7QSNF4WPFCE-IJ22M7MLS",
+      "title": "yes Both Teams To Score,yes Crystal Palace,yes Tie,yes Tie,no Over 4.5 goals scored,no Over 5.5 goals scored,no Over 4.5 goals scored,no Over 5.5 goals scored",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026WNGSHEPLYUTYJQQF-2SQBDMXP7",
+      "title": "yes Target Price: $51,168.32,no Target Price: $62.5206,no Target Price: $3.2718,no Target Price: $917.3583",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20263XDNT7CKCEPL52EU-LOF7SI3GZ",
+      "title": "no Toulouse wins by more than 1.5 goals,yes Al Ahli Saudi,no Al-Khaleej wins by more than 2.5 goals,no Al-Kholood wins by more than 2.5 goals,no Bologna wins by more than 1.5 goals,yes Galatasaray",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20263UGUCLZDR7INF4N2-3A5R7HNPG",
+      "title": "yes Cincinnati,yes Butler,yes Hofstra,yes North Florida",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026GK5UCLX4GTXCO72X-3N3NDB3CI",
+      "title": "yes Target Price: $3.65978,yes Target Price: $935.632,yes Target Price: $1,326.755",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026WNGSHEPLYUTYJQQF-YEJ4XH5DD",
+      "title": "yes Target Price: $51,168.32,yes Target Price: $62.5206,no Target Price: $3.2718,no Target Price: $917.3583",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026MKK34MGINLYMCYCO-CK2UCLGGS",
+      "title": "yes San Antonio,yes Houston,yes Georgia,yes Arizona,yes Houston,yes USC,yes Texas,yes Buffalo,yes Minnesota,yes Detroit,yes Green Bay,yes Denver",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026TPNBA22KU7KCO4DM-FZIG3OYFG",
+      "title": "yes Benjamin Pietri,yes fnatic,yes Matei Todoran,yes Eliz Maloney,yes Seo Yun Choi,yes Lorena Schaedel,yes Aneta Laboutkova",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026XFTNWVOAZNBAXSJQ-TFSI4IZI6",
+      "title": "yes Bayern Munich,yes Panathinaikos BC,yes BC Olympiakos Piraeus,yes Basile / Van Der Meerschen,yes Monaco,yes San Antonio,yes Denver,yes Liberty,yes Prairie View A&M,yes St. John's,yes St. Louis,yes Como",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UQUYW4TVU3MPX52X-W2CWEPLN4",
+      "title": "yes VJ Edgecombe: 4+,yes Stephon Castle: 6+,yes Aaron Wiggins: 10+,yes Jalen Johnson: 20+,yes Nickeil Alexander-Walker: 20+,yes Joel Embiid: 20+,yes LeBron James: 20+,yes Tyrese Maxey: 25+,yes VJ Edgecombe: 15+,yes Cooper Flagg: 15+,yes Stephon Castle: 15+,yes Victor Wembanyama: 30+,yes Joel Embiid: 10+,yes Victor Wembanyama: 14+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026E7WZXLWE7MLSYOWC-4B3VZEXNJ",
+      "title": "yes Amarni Banks,yes Angelica Raggi,yes Yasmin Ezzat,yes Iryna Shymanovich,yes Matilde Mariani",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "780.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026DAWU6NRSS2AO3F33-HSRNBA3LM",
+      "title": "no Paderborn,yes Over 0.5 goals scored,yes Over 0.5 goals scored,no Coventry,no Hull City wins by more than 1.5 goals,no Ipswich Town wins by more than 1.5 goals,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,no Bilbao wins by more than 1.5 goals,yes Over 0.5 goals scored,yes Over 0.5 goals scored,no Monza,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 1.5 goals scored",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026BR6WJ6XMUCLMC2PG-MQ3UQYHCU",
+      "title": "yes Buffalo,yes Detroit,yes Tampa Bay,yes Denver,yes San Francisco,yes Josh Allen: 175+,yes Bryce Young: 150+,yes Kirk Cousins: 150+,yes Baker Mayfield: 150+,yes Joe Milton III: 150+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026F25UMXBYZYLKR2IJ-KADTMLS2F",
+      "title": "yes Target Price: $90.90,no Target Price: $51,168.32,yes Target Price: $3,646.05,yes Target Price: $43.470,yes Target Price: $82.66",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "101.83",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026YO57NNBAQBBWXV5R-GZSHYWTDP",
+      "title": "yes Target Price: $499.20,yes Target Price: $1,566.73,yes Target Price: $62.5206,yes Target Price: $0.8132",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VIGUIQ7UUH2MLSMV-HHASS3F75",
+      "title": "no Joel Embiid: 4+,no Kentavious Caldwell-Pope: 4+,no De'Aaron Fox: 4+,no Victor Wembanyama: 5+,yes Tyrese Maxey: 2+,yes Kyrie Irving: 2+,yes Dylan Harper: 2+,no P.J. Washington: 10+,no Philadelphia wins by over 20.5 points,no De'Aaron Fox: 3+,yes Liberty,yes Boise St.,no Georgia Southern wins by over 14.5 points,no Quinnipiac wins by over 12.5 points",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026NBAOS4YOD63AHRZ7-WCMZTI52B",
+      "title": "yes Aregger / Waldner,yes Valentin Gonzalez-Galino,yes Carles Hernandez,yes Toufik Sahtali,yes Ares Teixido Garcia",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VA2VNSG6EH2MLSSB-CXOQPD63C",
+      "title": "yes Aaron Wiggins: 1+,yes Tyrese Maxey: 1+,yes Dyson Daniels: 4+,yes Jalen Johnson: 4+,yes LeBron James: 4+,yes Tyrese Maxey: 4+,yes VJ Edgecombe: 2+,yes Cooper Flagg: 4+,yes Kyrie Irving: 2+,yes Naji Marshall: 2+,yes De'Aaron Fox: 4+,yes Dylan Harper: 2+,yes Devin Vassell: 2+,yes Stephon Castle: 2+,yes VJ Edgecombe: 20+,yes Daniel Gafford: 15+,yes P.J. Washington: 20+,yes De'Aaron Fox: 15+,yes Devin Vassell: 15+,yes Aaron Wiggins: 10+,yes Dyson Daniels: 10+,yes Nickeil Alexander-Walker: 15+,yes Dominick Barlow: 5+,yes Joel Embiid: 15+,yes LeBron James: 15+,yes Tyrese Maxey: 20+,yes VJ Edgecombe: 10+,yes Cooper Flagg: 20+,yes P.J. Washington: 10+,yes De'Aaron Fox: 10+,yes Dylan Harper: 15+,yes Devin Vassell: 10+,yes Stephon Castle: 10+,yes Cooper Flagg: 4+,yes Daniel Gafford: 4+,yes Morez Johnson Jr.: 2+,yes P.J. Washington: 4+,yes Dylan Harper: 4+,yes Stephon Castle: 4+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026M5K7CIM7X6DJOESB-NMLSYOKJU",
+      "title": "yes Leverkusen,yes Leipzig,yes Freiburg,yes Bayern Munich wins by more than 1.5 goals,yes Slavia Prague,yes Viking,yes Barcelona,yes Real Madrid,yes Atletico,yes Over 1.5 goals scored,yes Sporting CP,yes Paris FC,yes Napoli,yes Milan,yes Juventus,yes Lazio,yes Galatasaray",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LPM53UCLY4HWW6MI-DUUAWXQWL",
+      "title": "no Jalen Johnson: 4+,no Joel Embiid: 3+,no Cooper Flagg: 5+,no De'Aaron Fox: 4+,yes Illinois",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026YA4UB6ZEM64CXEYZ-TZUCLNRK6",
+      "title": "yes Liberty,yes New Mexico,yes Boise St.,yes Indiana,yes USC",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026QGVPJPHMLSUW3MCV-JWHELODG3",
+      "title": "no Target Price: $499.20,no Target Price: $51,168.32,yes Target Price: $5.57850,no Target Price: $0.0552310,no Target Price: $1,566.73,no Target Price: $62.5206,no Target Price: $3.2718,no Target Price: $67.0120,yes Target Price: $82.66,no Target Price: $0.8132,no Target Price: $917.3583",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026X44C3PVQF7FIXUCL-TWRZC2WTI",
+      "title": "yes FURIA,yes fnatic,yes Astralis,yes B8,yes Aurora,yes Team Spirit",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20264FLY2CUCLXUA56WD-XAKNULENT",
+      "title": "yes Basile / Van Der Meerschen,yes Orel Kimhi,yes Arthur Nagel,yes Sebastian Gima,yes Valentin Gonzalez-Galino,yes Pavel Lagutin,yes Alejandro Manzanera Pertusa,yes Matei Todoran,yes Ignacio Parisca,yes Tiago Pereira,yes Carles Hernandez,yes Toufik Sahtali,yes Juan Bautista Torres,yes Ali Yazdani",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20265GO6WEDZ6DQ5YXKH-3PMNBABSU",
+      "title": "yes Both Teams To Score,yes Bayern Munich,yes Both Teams To Score,yes West Ham,yes Tokyo,yes Both Teams To Score,yes PSG,yes Over 1.5 goals scored,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Roma",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20266YVXMK3T65MLSY6G-4STK6BXXH",
+      "title": "yes Nickeil Alexander-Walker: 3+,yes LeBron James: 2+,yes VJ Edgecombe: 2+,yes Onyeka Okongwu: 1+,yes Joel Embiid: 1+,yes Jalen Johnson: 20+,yes Nickeil Alexander-Walker: 15+,yes Dominick Barlow: 5+,yes Joel Embiid: 15+,yes LeBron James: 15+,yes Tyrese Maxey: 15+,yes Dyson Daniels: 6+,yes LeBron James: 8+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026DFJ7JDVCTDPZCS33-K2SHNNBAS",
+      "title": "yes Tie,yes Alaves,yes Barcelona,yes Vallecano,yes Tie,yes Real Sociedad,yes Real Madrid,yes Getafe,yes Osasuna,yes Malaga,yes Bilbao",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026N6WXEPLYAXJOILJG-XPNGJVCZ6",
+      "title": "yes Over 204.5 points,yes Over 210.5 points,yes Over 192.5 points,yes Over 210.5 points,yes Over 115.5 points,yes Over 109.5 points,yes Over 134.5 points,yes Over 119.5 points,yes Over 121.5 points,yes Over 117.5 points,yes Over 119.5 points,yes Over 128.5 points,yes Over 122.5 points,yes Over 111.5 points,yes Over 119.5 points,yes Over 128.5 points,yes Over 116.5 points,yes Over 3.5 goals scored,yes Over 3.5 goals scored,yes Over 3.5 goals scored",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026H4TFT64CSIMLSI5Z-ATBDB2Q2Q",
+      "title": "yes Philadelphia,yes San Antonio,yes Boston,yes Portland,yes Joel Embiid: 15+,yes Tyrese Maxey: 15+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UCLELAQOYBASZ2EI-REIBVXMSI",
+      "title": "yes Jacksonville,yes Caleb Williams: 150+,yes Trevor Lawrence: 175+,yes D'Andre Swift: 1+",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LEDSHVAKWUCLI2XI-7V2CPR4IP",
+      "title": "yes Thomas Faurel,yes Orel Kimhi,yes Georgios Dimitriou,yes Pavel Lagutin,yes Matei Todoran,yes Tiago Pereira,yes Toufik Sahtali,yes Ali Yazdani,yes Eliz Maloney,yes Chelsea Fontenel,yes Aleksandra Iankovskaia",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026W3AAN73WNK3ROGBP-62EPLIGEI",
+      "title": "yes Bayern Munich,no Over 5.5 goals scored,yes Viking,yes PSG,yes Over 2.5 goals scored,no Bologna,yes Over 1.5 goals scored",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026EKBD6X7ETC4WNBAV-655RHXPN2",
+      "title": "no Reg Time: Toluca,yes Al Ahli Saudi,no Al-Khaleej,yes AL Suqoor",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026NBAWSMJA45W4YRYU-GP5WC55RU",
+      "title": "yes Ryan Peniston,yes Bayern Munich wins by more than 1.5 goals,yes Alejandro Garcia Carbajal,yes Maxence Bertimon,yes Adelina Lacinova,no 9+ corners,no Alaves over 2.5 goals,yes PSG,no Toulouse over 1.5 goals,yes Over 1.5 goals scored,no Roma wins by more than 2.5 goals,yes Roma over 1.5 goals,yes Shuai Zhang",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026F62O3VSR6TLIQPZZ-MEL3AINBA",
+      "title": "yes Olimpia,yes Miles Jones,yes Alejo Sanchez Quilez,yes Benjamin Pietri,yes Bayern Munich,yes Valentin Gonzalez-Galino,yes Alejandro Manzanera Pertusa,yes Matei Todoran,yes Eliz Maloney,yes Aleksandra Iankovskaia,yes Ares Teixido Garcia,yes Aneta Laboutkova,yes Carla Vazquez Alcudia,yes Tokyo,yes Sporting CP,yes PSG,yes Al Ahli Saudi,yes AL Suqoor,yes Galatasaray",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026NOZOXUXIFF6NS36Y-YNBAMACP5",
+      "title": "yes Josh Allen: 14+,yes Cam Ward: 16+,yes Jayden Daniels: 15+,yes Joe Burrow: 1+,yes Shedeur Sanders: 1+,yes Caleb Williams: 1+,yes Trevor Lawrence: 1+,yes Baker Mayfield: 1+,yes J.J. McCarthy: 1+,yes Cam Ward: 1+,yes Jayden Daniels: 1+,yes Joe Burrow: 175+,yes Jared Goff: 175+,yes Jordan Love: 200+,yes Caleb Williams: 175+,yes Trevor Lawrence: 175+,yes Bo Nix: 150+,yes Cam Ward: 150+,yes Jayden Daniels: 150+,yes Sam Darnold: 150+,yes Josh Allen: 4+,yes Corey Kiner: 3+,yes Christian McCaffrey: 12+,yes Kaelon Black: 5+,yes Cincinnati wins by over 2.5 points,no Josh Allen: 3+,no Rhamondre Stevenson: 3+,no Chuba Hubbard: 3+,no Aaron Jones Sr.: 3+,no Justin Jefferson: 3+,no Drake London: 3+,no Amon-Ra St. Brown: 3+,no Jahmyr Gibbs: 3+,no Matthew Golden: 3+,no Devaughn Vele: 2+,no Jonah Coleman: 3+,no Trey McBride: 2+,no CeeDee Lamb: 3+,no George Pickens: 3+,no Javonte Williams: 3+,no Jaxon Smith-Njigba: 3+,no Zach Charbonnet: 3+,yes Christian McCaffrey: 1+,no Over 66.5 points,no Over 71.5 points",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026B6MLRLWW2JMNBAJN-WJP66WPWN",
+      "title": "yes Bayern Munich,yes West Ham,yes Aston Villa,yes Bournemouth,yes Manchester City,yes Liverpool,yes Leeds United,yes Manchester United,yes Brighton,yes Alaves,yes PSG,yes Monaco,yes Paris FC,yes Lens,yes Al Ahli Saudi,yes Al Nassr,yes Al-Ittihad,yes AL Suqoor,yes Roma",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026NBAEV5U2JSF35YKP-BT5KZAKCK",
+      "title": "yes Liberty,yes New Mexico,yes Boise St.,yes Montana St.,yes Indiana,yes Stephen F. Austin,yes South Dakota,yes Georgia,yes Youngstown St.,yes North Dakota,yes UTSA,yes Miami (FL),yes South Dakota St.,no Utah wins by over 20.5 points,yes Cincinnati,yes Detroit,yes Green Bay,yes San Francisco,no Chicago wins by over 20.5 points",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LZXZYLA4YNNNNBAC-HWL3G3KSG",
+      "title": "yes Lorenzo Angelini,yes Jacopo Bilardo,yes Miles Jones,yes Alejo Sanchez Quilez,yes Benjamin Pietri,yes Ryan Peniston,yes Valerio Aboian,yes Daniel Rincon,yes Federico Agustin Gomez,yes Stefan Kozlov,yes Nicolas Jarry,yes Robin Catry,yes Nicolas Kicker,yes Peter Makk,yes Lui Maxted,yes Facundo Mena,yes Filip Misolic,yes Thomas Faurel,yes Gonzalo Villanueva,yes Gavin Young,yes Igor Marcondes,yes Bryant,yes Columbia,yes Illinois,yes Prairie View A&M,yes Niagara,yes Tennessee St.,yes Cincinnati,yes Butler,yes Hofstra,yes Xavier,yes St. John's,yes South Dakota,yes North Florida",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "volume_fp": "0.00",
+      "change": null
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026APB7IFHLQRCCZWWJ-IGSUBEPL4",
+      "title": "no Texas Tech wins by over 3.5 points,yes Utah wins by over 2.5 points,yes Boise St.,yes Utah wins by over 1.5 points,yes Liberty over 23.5 points,yes North Dakota St. over 6.5 points,yes New Mexico over 13.5 points,yes Over 36.5 points,yes Over 44.5 points,yes Over 44.5 points",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "1.0000",
+      "volume_fp": "0.00",
+      "change": null
+    }
+  ],
+  "scan_truncated": true
+}
