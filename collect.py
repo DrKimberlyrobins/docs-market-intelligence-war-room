@@ -13,7 +13,7 @@ previous={m["ticker"]:m for m in json.loads(p.read_text())["markets"]} if p.exis
 markets=[]
 errors=[]
 series=get("/series",{"category":"Sports"}).get("series",[])
-selected=[s for s in series if any(x in s.get("ticker","").upper() for x in ("NBA","NCAAB","NCAAW","SOCCER","JLEAGUE","J1","EPL","UCL","MLS","LALIGA","BUNDESLIGA","SERIEA","LIGUE1")) and not any(x in s.get("ticker","").upper() for x in ("MVE","COMBO"))]
+selected=[s for s in series if any(x in s.get("ticker","").upper() for x in ("NBA","NCAAB","NCAAW","NCAAMB","SOCCER","JLEAGUE","J1","EPL","UCL","MLS","LALIGA","BUNDESLIGA","SERIEA","LIGUE1")) and not any(x in s.get("ticker","").upper() for x in ("MVE","COMBO","SGP","NCAAMBACHAMP","NCAAMB2ML"))]
 for s in selected:
     cursor=""
     try:
