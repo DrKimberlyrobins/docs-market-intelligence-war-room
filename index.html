@@ -1,1 +1,52 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOC'S MARKET INTELLIGENCE WAR ROOM</title><style>body{font:16px system-ui;color:#111;background:white;max-width:850px;margin:20px auto;padding:0 14px}h1{font-size:23px}article{border:1px solid #ccc;border-radius:8px;padding:12px;margin:10px 0;overflow-wrap:anywhere}button,input{font:inherit;padding:8px;max-width:90%}small{color:#555} @media print{button,input{display:none}article{break-inside:avoid}}</style><h1>DOC'S MARKET INTELLIGENCE WAR ROOM</h1><p>Read-only research • Central Time</p><p id="status">Loading...</p><button onclick="load()">Refresh</button> <button onclick="print()">Print</button><p><input id="search" placeholder="Search team or market" oninput="render()"></p><main id="rows"></main><p>Price movement does not confirm bot activity. No predictive advantage established.</p><script>let data=[];const cents=v=>v==null?'Unavailable':(Number(v)*100).toFixed(1)+'¢';function render(){const root=document.getElementById('rows');root.replaceChildren();const q=document.getElementById('search').value.toLowerCase();for(const m of data.filter(m=>(m.title+' '+m.ticker).toLowerCase().includes(q)).sort((a,b)=>(a.series||'').localeCompare(b.series||'')||(a.expected_expiration_time||'').localeCompare(b.expected_expiration_time||''))){const a=document.createElement('article');for(const [tag,t] of [['small',m.series||m.event_ticker||m.ticker],['h3',m.title],['p','YES bid: '+cents(m.yes_bid_dollars)+' | YES ask: '+cents(m.yes_ask_dollars)],['p','Volume: '+(m.volume_fp??'Unavailable')+' | Ask change: '+cents(m.change)]]){const el=document.createElement(tag);el.textContent=t;a.append(el)}const t=m.trade_sample;const el=document.createElement('p');if(t){const y=t.totals.yes,n=t.totals.no,u=t.totals.unknown;el.textContent='15-minute trade sample'+(t.partial?' (partial)':'')+' | YES: '+y.toFixed(2)+' | NO: '+n.toFixed(2)+' | Unknown: '+u.toFixed(2)+' | Net known pressure: '+(y-n).toFixed(2)+' | Trades: '+t.trade_count+' | Largest repeated side/size count: '+t.largest_repeated_side_size_count+' | Bot identity: unconfirmed';}else{el.textContent=m.trade_error?'Trade sample unavailable: '+m.trade_error:'Trade sample not collected';}a.append(el);root.append(a)}}async function load(){try{const r=await fetch('data/snapshots.json?'+Date.now());if(!r.ok)throw Error('No published snapshot');const d=await r.json();data=d.markets.filter(m=>!m.ticker.includes('MVE')&&Number(m.yes_ask_dollars)>0);document.getElementById('status').textContent=new Date(d.timestamp).toLocaleString('en-US',{timeZone:'America/Chicago'})+' CT | '+data.length+' valid markets'+(d.scan_truncated?' | Partial coverage':'')+(data.length?'':' | Awaiting valid quotes');render()}catch(e){document.getElementById('status').textContent=e.message}}load()</script></html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOC'S MARKET INTELLIGENCE WAR ROOM</title><style>body{font:16px system-ui;color:#111;background:white;max-width:850px;margin:20px auto;padding:0 14px}h1{font-size:23px}article{border:1px solid #ccc;border-radius:8px;padding:12px;margin:10px 0;overflow-wrap:anywhere}button,input{font:inherit;padding:8px;max-width:90%}small{color:#555}
+#topics{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#topics button[aria-pressed="true"]{color:white;background:#17365d;border-color:#17365d}
+@media print{.controls{display:none}body,small{color:#000;background:#fff}article{break-inside:avoid}}</style><h1>DOC'S MARKET INTELLIGENCE WAR ROOM</h1><p>Read-only research • Central Time</p><p id="status">Loading...</p><div class="controls">
+<nav id="topics" aria-label="Market topics">
+<button type="button" data-topic="all" aria-pressed="true">All markets</button>
+<button type="button" data-topic="college" aria-pressed="false">College basketball</button>
+<button type="button" data-topic="men" aria-pressed="false">Men’s college basketball</button>
+<button type="button" data-topic="women" aria-pressed="false">Women’s college basketball</button>
+<button type="button" data-topic="nba" aria-pressed="false">NBA</button>
+<button type="button" data-topic="wnba" aria-pressed="false">WNBA</button>
+<button type="button" data-topic="soccer" aria-pressed="false">Soccer</button>
+<button type="button" data-topic="other" aria-pressed="false">Other markets</button>
+</nav>
+<button type="button" onclick="load()">Refresh</button>
+<button type="button" onclick="window.print()">Print current view</button>
+<p><input id="search" aria-label="Search team or market" placeholder="Search team or market" oninput="render()"></p>
+</div>
+<h2 id="topic-title">All markets</h2>
+<p id="results" role="status"></p><main id="rows"></main><p>Price movement does not confirm bot activity. No predictive advantage established.</p><script>
+let data = [];
+let activeTopic = document.querySelector('#topics [aria-pressed="true"]');
+document.getElementById('topics').addEventListener('click', event => {
+    const button = event.target.closest('button[data-topic]');
+    if (!button) return;
+    activeTopic.setAttribute('aria-pressed', 'false');
+    activeTopic = button;
+    activeTopic.setAttribute('aria-pressed', 'true');
+    render();
+});
+function marketTopic(market) {
+    const series = (market.series || market.event_ticker || market.ticker || '').toUpperCase();
+    if (/^KX(NCAAMB|NCAAB|MARMAD)/.test(series) && !series.startsWith('KXNCAAMBACHAMP')) return 'men';
+    if (/^KX(NCAAWB|WMARMAD)/.test(series)) return 'women';
+    if (series.includes('WNBA')) return 'wnba';
+    if (series.includes('NBA')) return 'nba';
+    if (series.includes('SOCCER') || /^KX(EPL|UAEPL|UCL|MLS|LALIGA|BUNDESLIGA|SERIEA|LIGUE1|JLEAGUE|J1)/.test(series)) return 'soccer';
+    return 'other';
+}
+const cents=v=>v==null?'Unavailable':(Number(v)*100).toFixed(1)+'¢';function render(){const root=document.getElementById('rows');root.replaceChildren();const q = document.getElementById('search').value.trim();
+const topic = activeTopic.dataset.topic;
+const visible = data.filter(market => {
+    const category = marketTopic(market);
+    const matchesTopic = topic === 'all' || category === topic ||
+        (topic === 'college' && (category === 'men' || category === 'women'));
+    return matchesTopic && (market.title + ' ' + market.ticker).toLowerCase().includes(q.toLowerCase());
+}).sort((a,b)=>(a.series||'').localeCompare(b.series||'')||(a.expected_expiration_time||'').localeCompare(b.expected_expiration_time||''));
+document.getElementById('topic-title').textContent = activeTopic.textContent;
+document.getElementById('results').textContent = visible.length
+    ? visible.length.toLocaleString() + (visible.length === 1 ? ' market' : ' markets') + (q ? ' matching “' + q + '”' : '')
+    : (q ? 'No markets match “' + q + '” in this topic.' : 'No markets available in this topic.');
+for (const m of visible){const a=document.createElement('article');for(const [tag,t] of [['small',m.series||m.event_ticker||m.ticker],['h3',m.title],['p','YES bid: '+cents(m.yes_bid_dollars)+' | YES ask: '+cents(m.yes_ask_dollars)],['p','Volume: '+(m.volume_fp??'Unavailable')+' | Ask change: '+cents(m.change)]]){const el=document.createElement(tag);el.textContent=t;a.append(el)}const t=m.trade_sample;const el=document.createElement('p');if(t){const y=t.totals.yes,n=t.totals.no,u=t.totals.unknown;el.textContent='15-minute trade sample'+(t.partial?' (partial)':'')+' | YES: '+y.toFixed(2)+' | NO: '+n.toFixed(2)+' | Unknown: '+u.toFixed(2)+' | Net known pressure: '+(y-n).toFixed(2)+' | Trades: '+t.trade_count+' | Largest repeated side/size count: '+t.largest_repeated_side_size_count+' | Bot identity: unconfirmed';}else{el.textContent=m.trade_error?'Trade sample unavailable: '+m.trade_error:'Trade sample not collected';}a.append(el);root.append(a)}}async function load(){try{const r=await fetch('data/snapshots.json?'+Date.now());if(!r.ok)throw Error('No published snapshot');const d=await r.json();data=d.markets.filter(m=>!m.ticker.includes('MVE')&&Number(m.yes_ask_dollars)>0);document.getElementById('status').textContent=new Date(d.timestamp).toLocaleString('en-US',{timeZone:'America/Chicago'})+' CT | '+data.length+' valid markets'+(d.scan_truncated?' | Partial coverage':'')+(data.length?'':' | Awaiting valid quotes');render()}catch(e){document.getElementById('status').textContent=e.message}}load()</script></html>
